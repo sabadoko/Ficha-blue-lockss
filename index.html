@@ -2,9 +2,62 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <title>Ficha de RPG</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b0d">
+  <title>Minhas Fichas · Blue Lock TTRPG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-  <h1>Meu site de fichas de RPG está no ar!</h1>
+
+  <header class="topo">
+    <div class="topo-int">
+      <a class="marca" href="#/" aria-label="Blue Lock TTRPG, ir para Minhas Fichas">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 3v18" stroke="currentColor" stroke-width="1.6"/>
+          <circle cx="12" cy="12" r="2.6" fill="#4c82e6"/>
+        </svg>
+        <span>Blue Lock TTRPG</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#/" id="nav-fichas">Minhas Fichas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="pagina" tabindex="-1"></main>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <!-- Utilidades -->
+  <script src="js/util/util.js"></script>
+  <script src="js/util/icones.js"></script>
+
+  <!-- Dados do RPG (aqui você cadastra classes, origens, subclasses...) -->
+  <script src="js/dados/atributos.js"></script>
+  <script src="js/dados/pericias.js"></script>
+  <script src="js/dados/classes.js"></script>
+  <script src="js/dados/origens.js"></script>
+  <script src="js/dados/subclasses.js"></script>
+  <script src="js/dados/habilidades.js"></script>
+  <script src="js/dados/armas.js"></script>
+  <script src="js/dados/progressao.js"></script>
+
+  <!-- Regras e serviços -->
+  <script src="js/regras/modeloFicha.js"></script>
+  <script src="js/servicos/armazenamento.js"></script>
+
+  <!-- Componentes visuais -->
+  <script src="js/componentes/modal.js"></script>
+  <script src="js/componentes/avatar.js"></script>
+  <script src="js/componentes/formularioFicha.js"></script>
+  <script src="js/componentes/painelPersonagem.js"></script>
+
+  <!-- Telas e início -->
+  <script src="js/telas/biblioteca.js"></script>
+  <script src="js/telas/ficha.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
